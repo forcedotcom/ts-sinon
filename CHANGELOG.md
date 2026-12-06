@@ -1,3 +1,12 @@
+## [1.4.46](https://github.com/forcedotcom/ts-sinon/compare/1.4.45...1.4.46) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([d755c19](https://github.com/forcedotcom/ts-sinon/commit/d755c19e55da9902014b3a6ea5cc337cd11f966f))
+
+
+
 ## [1.4.45](https://github.com/forcedotcom/ts-sinon/compare/1.4.44...1.4.45) (2026-11-09)
 
 
