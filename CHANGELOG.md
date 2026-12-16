@@ -1,3 +1,12 @@
+## [1.4.47](https://github.com/forcedotcom/ts-sinon/compare/1.4.46...1.4.47) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump semver from 5.7.2 to 5.7.3 ([6022dce](https://github.com/forcedotcom/ts-sinon/commit/6022dce61ded1ab17b7eda34c0a6ac09d54555e6))
+
+
+
 ## [1.4.46](https://github.com/forcedotcom/ts-sinon/compare/1.4.45...1.4.46) (2026-12-06)
 
 
